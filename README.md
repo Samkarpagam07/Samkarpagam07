@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Samuel Natarajan 👋
 
-<!--
-**Samkarpagam07/Samkarpagam07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BE Computer Science and Engineering Student**  
+🏫 Karpagam College of Engineering | 2025–2029  
+📍 Coimbatore, Tamil Nadu, India
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Passionate about software development and problem-solving.
+- Currently strengthening my Data Structures and Algorithms (DSA) skills.
+- Exploring Artificial Intelligence (AI), its evolving technologies, and related tech stacks.
+- Interested in building innovative AI-integrated hardware projects that connect software with the physical world, especially in **Cyber-Physical Systems (CPS)**.
+
+## 🛠️ Technical Skills
+
+- **Programming Languages:** C, C++, Java, Python
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+
+## 🚀 Projects
+
+- **[Easy-Rail](https://github.com/Samkarpagam07/Easy-Rail)** – Train-booking website demonstration.
+- **[Learning-arc](https://github.com/Samkarpagam07/Learning-arc)** – Interactive learning platform.
+- **[Trie-Vox](https://github.com/Samkarpagam07/Trie-Vox)** – Browser-based voice assistant.
+- **[Java-Assignment](https://github.com/Samkarpagam07/Java-Assignment)** – Java programming assignments.
+
+## 🎯 Current Goals
+
+- Strengthen problem-solving and DSA.
+- Explore AI and emerging technologies.
+- Build meaningful AI-integrated projects.
+- Prepare for technical internships and placements.
+
+## 📫 Connect With Me
+
+- **GitHub:** [@Samkarpagam07](https://github.com/Samkarpagam07)
