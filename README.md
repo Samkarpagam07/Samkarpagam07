@@ -35,10 +35,9 @@
 ## 🚀 Projects
 
 - **[Easy-Rail](https://github.com/Samkarpagam07/Easy-Rail)** – Train-booking website demonstration.
-- **[Learning-arc](https://github.com/Samkarpagam07/Learning-arc)** – Interactive learning platform.
-- **[Trie-Vox](https://github.com/Samkarpagam07/Trie-Vox)** – Browser-based voice assistant.
-- **[Java-Assignment](https://github.com/Samkarpagam07/Java-Assignment)** – Java programming assignments.
-
+- **[Learning-arc](https://github.com/Samkarpagam07/Learning-arc)** – Interactive learning platform with AI-powered doubt-solving.
+- **[Trie-Vox](https://github.com/Samkarpagam07/Trie-Vox)** – Browser-based voice assistant using Trie-based command suggestions.
+- 
 ## 🎯 Current Goals
 
 - Strengthen problem-solving and DSA.
