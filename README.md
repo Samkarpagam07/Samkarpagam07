@@ -7,10 +7,10 @@
 ## 👨‍💻 About Me
 
 - Passionate about software development and problem-solving.
-- Currently strengthening my Data Structures and Algorithms (DSA) skills.
-- Exploring Artificial Intelligence (AI), its evolving technologies, and related tech stacks.
-- Interested in building innovative AI-integrated hardware projects that connect software with the physical world, especially in **Cyber-Physical Systems (CPS)**.
-
+- Actively strengthening my Data Structures and Algorithms (DSA) skills.
+- Exploring Artificial Intelligence, emerging technologies, and modern AI tech stacks.
+- Interested in developing AI-integrated hardware projects and exploring Cyber-Physical Systems (CPS), bringing intelligence into the physical world.
+- 
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
@@ -40,11 +40,12 @@
 - 
 ## 🎯 Current Goals
 
-- Strengthen problem-solving and DSA.
-- Explore AI and emerging technologies.
-- Build meaningful AI-integrated projects.
+- Strengthen Data Structures and Algorithms (DSA) and problem-solving skills.
+- Explore Artificial Intelligence, Generative AI, and emerging technologies.
+- Develop AI-integrated software and hardware projects.
+- Explore Cyber-Physical Systems (CPS).
 - Prepare for technical internships and placements.
-
+  
 ## 📫 Connect With Me
 
 - **GitHub:** [@Samkarpagam07](https://github.com/Samkarpagam07)
