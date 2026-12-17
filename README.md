@@ -19,8 +19,8 @@
 - Java (Basics)
 
 ### 🌐 Web Technologies
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 ### 🗄️ Database & Backend Services
