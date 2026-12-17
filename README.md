@@ -34,3 +34,4 @@
 ## 📫 Connect With Me
 
 - **GitHub:** [@Samkarpagam07](https://github.com/Samkarpagam07)
+- **LinkedIn:** [Samuel Natarajan](https://www.linkedin.com/in/samuel-natarajan-9731a33b8/)
