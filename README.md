@@ -13,10 +13,25 @@
 
 ## 🛠️ Technical Skills
 
-- **Programming Languages:** C, C++, Java, Python
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub
+### 💻 Programming Languages
+- C
+- C++
+- Java (Basics)
 
+### 🌐 Web Technologies
+- HTML5
+- CSS3
+- JavaScript
+
+### 🗄️ Database & Backend Services
+- MySQL
+- Firebase
+
+### 🔧 Developer Tools
+- Git
+- GitHub
+- Visual Studio Code
+- 
 ## 🚀 Projects
 
 - **[Easy-Rail](https://github.com/Samkarpagam07/Easy-Rail)** – Train-booking website demonstration.
